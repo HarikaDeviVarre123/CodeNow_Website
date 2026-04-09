@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeNow - Master Coding. Land Your Dream Tech Job.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css" rel="stylesheet"/>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h2><span>Code</span>Now</h2>
+        <i class="ri-menu-line" id="menu-icon"></i>
+        <div class="links" id="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Services</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact Us</a>
+        </div>
+        <button class="header-btn">Get Started Free</button>
+    </div>
+
+    <!-- HERO SECTION -->
+    <div class="hero-section">
+        <div class="left">
+            <p class="slogan-text">🚀 Trusted by 10,000+ Engineers</p>
+            <h1>Master Coding. Land Your <span>Dream</span> Tech <span>Job!</span></h1>
+            <p class="text">Code Now prepares you for top-tier interviews at Google, Amazon, Microsoft and more. Practice real problems, get expert feedback, and grow with a community of passionate developers.</p>
+            <div class="hero-buttons">
+                <button class="btn-primary">Start Practicing Free</button>
+                <button class="btn-outline">View Roadmaps</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-num">500+</span>
+                    <span class="stat-label">DSA Problems</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">98%</span>
+                    <span class="stat-label">Placement Rate</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-num">50+</span>
+                    <span class="stat-label">Expert Mentors</span>
+                </div>
+            </div>
+        </div>
+        <div class="right">
+            <div class="code-window">
+                <div class="code-titlebar">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="code-filename">solution.js</span>
+                </div>
+                <div class="code-body">
+                    <pre><span class="c-cm">// Two Sum — LeetCode #1 ✅</span>
+<span class="c-kw">function</span> <span class="c-fn">twoSum</span>(<span class="c-var">nums</span>, <span class="c-var">target</span>) {
+  <span class="c-kw">const</span> <span class="c-var">map</span> = <span class="c-kw">new</span> <span class="c-fn">Map</span>();
+  <span class="c-kw">for</span> (<span class="c-kw">let</span> <span class="c-var">i</span> = <span class="c-num">0</span>; <span class="c-var">i</span> &lt; <span class="c-var">nums</span>.length; <span class="c-var">i</span>++) {
+    <span class="c-kw">const</span> <span class="c-var">diff</span> = <span class="c-var">target</span> - <span class="c-var">nums</span>[<span class="c-var">i</span>];
+    <span class="c-kw">if</span> (<span class="c-var">map</span>.<span class="c-fn">has</span>(<span class="c-var">diff</span>))
+      <span class="c-kw">return</span> [<span class="c-var">map</span>.<span class="c-fn">get</span>(<span class="c-var">diff</span>), <span class="c-var">i</span>];
+    <span class="c-var">map</span>.<span class="c-fn">set</span>(<span class="c-var">nums</span>[<span class="c-var">i</span>], <span class="c-var">i</span>);
+  }
+}
+<span class="c-cm">// Time: O(n)  |  Space: O(n)</span></pre>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ABOUT SECTION -->
+    <div class="about-container">
+        <div class="title">
+            <h1>About Us</h1>
+            <p class="section-sub">We're a team of engineers from top tech companies who believe everyone deserves world-class coding education.</p>
+        </div>
+
+        <div class="information">
+            <div class="left about-img-1"></div>
+            <div class="right">
+                <h2>Built by Engineers, For Engineers</h2>
+                <h3>Our Mission &amp; Vision</h3>
+                <p>Code Now was founded in 2022 by a group of software engineers who went through the grind of cracking FAANG interviews. We experienced firsthand how scattered and expensive quality resources were — so we built the platform we wished had existed.</p>
+                <br>
+                <p>Our goal is simple: give every aspiring developer the structured practice, mentorship, and community support they need to land roles at their dream companies.</p>
+                <ul class="about-features">
+                    <li>✓ Curated 500+ problems mapped to real interview patterns</li>
+                    <li>✓ Step-by-step video explanations for every solution</li>
+                    <li>✓ Weekly mock interviews with industry engineers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="information">
+            <div class="left about-img-2"></div>
+            <div class="right">
+                <h2>A Proven Track Record</h2>
+                <h3>Results That Speak for Themselves</h3>
+                <p>Since launching, over 10,000 students have used Code Now to prepare for technical interviews. Our structured roadmaps guide you from complete beginner to interview-ready in just 3 months.</p>
+                <br>
+                <p>Our students have secured positions at Google, Microsoft, Amazon, Flipkart, Infosys, TCS and hundreds of high-growth startups. Our placement rate consistently exceeds 98% for students who complete our full program.</p>
+                <ul class="about-features">
+                    <li>✓ 10,000+ students placed globally</li>
+                    <li>✓ Average salary hike of 2.5× after placement</li>
+                    <li>✓ Partnered with 200+ hiring companies</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- SERVICES SECTION -->
+    <div class="services-container">
+        <div class="title">
+            <h1>Our Services</h1>
+            <p class="section-sub">Everything you need to go from zero to interview-ready — structured, practical, and community-driven.</p>
+        </div>
+        <div class="card-container">
+
+            <div class="card">
+                <div class="card-icon" style="background:#f0fdf4;">🧩</div>
+                <div class="card-content">
+                    <h2>DSA Problem Bank</h2>
+                    <p>500+ handpicked Data Structures &amp; Algorithms problems organized by topic, difficulty, and company tag. Every problem includes editorial, hints, and video explanation.</p>
+                    <span class="card-tag tag-green">500+ Problems</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#eff6ff;">🗺️</div>
+                <div class="card-content">
+                    <h2>Interview Roadmaps</h2>
+                    <p>Structured 12-week roadmaps for different roles — SDE-1, SDE-2, Frontend, Backend, and Full Stack. Know exactly what to study and when to study it.</p>
+                    <span class="card-tag tag-blue">Self-Paced</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#fef3c7;">🎙️</div>
+                <div class="card-content">
+                    <h2>Mock Interviews</h2>
+                    <p>Practice live 45-minute mock interviews with experienced engineers from FAANG companies. Get real-time feedback on approach, code quality, and communication.</p>
+                    <span class="card-tag tag-yellow">Live Sessions</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#fdf4ff;">🧠</div>
+                <div class="card-content">
+                    <h2>System Design Prep</h2>
+                    <p>Deep-dive into designing scalable systems: URL shorteners, chat apps, ride-sharing platforms. Learn HLD, LLD, and database design with guided case studies.</p>
+                    <span class="card-tag tag-purple">Advanced</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#fff1f2;">👥</div>
+                <div class="card-content">
+                    <h2>1-on-1 Mentorship</h2>
+                    <p>Get paired with a dedicated mentor who guides your learning, reviews your code, helps with resume building, and refers you to openings at their company.</p>
+                    <span class="card-tag tag-red">Premium</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-icon" style="background:#f0fdfa;">📜</div>
+                <div class="card-content">
+                    <h2>Certifications</h2>
+                    <p>Earn industry-recognized certificates in DSA, Web Development, and System Design. Share them directly on LinkedIn and attach them to your resume.</p>
+                    <span class="card-tag tag-teal">Verified</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- TESTIMONIALS SECTION -->
+    <div class="testimonials-container">
+        <div class="title">
+            <h1>What Our Students Say</h1>
+            <p class="section-sub">Real stories from engineers who cracked their dream jobs using Code Now.</p>
+        </div>
+        <div class="testimonials-grid">
+
+            <div class="tcard">
+                <div class="stars">★★★★★</div>
+                <p class="tcard-quote">"Code Now's structured roadmap helped me go from zero DSA knowledge to cracking my Google interview in just 14 weeks. The mock interviews were incredibly realistic and the feedback was invaluable."</p>
+                <div class="tcard-author">
+                    <div class="avatar">AR</div>
+                    <div>
+                        <p class="author-name">Arjun Reddy</p>
+                        <p class="author-role">SDE-2 @ Google, Hyderabad</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tcard">
+                <div class="stars">★★★★★</div>
+                <p class="tcard-quote">"The problem bank is phenomenal. I solved 300 problems in 8 weeks. The editorial explanations are clearer than anything else I've found online. Highly recommend to anyone preparing seriously."</p>
+                <div class="tcard-author">
+                    <div class="avatar">PK</div>
+                    <div>
+                        <p class="author-name">Priya Krishnamurthy</p>
+                        <p class="author-role">Frontend Engineer @ Microsoft</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tcard">
+                <div class="stars">★★★★★</div>
+                <p class="tcard-quote">"My mentor was an Amazon SDE-3 who reviewed my code every week and referred me internally. I got the offer in 6 weeks. Best investment I've ever made in my career."</p>
+                <div class="tcard-author">
+                    <div class="avatar">VS</div>
+                    <div>
+                        <p class="author-name">Vikram Sharma</p>
+                        <p class="author-role">SDE @ Amazon, Bangalore</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer-container">
+        <div class="col-3">
+            <h1><span style="color:#4ade80;">Code</span>Now</h1>
+            <br>
+            <p>Empowering 10,000+ engineers to crack top tech interviews and build rewarding careers. Practice smarter, land faster.</p>
+            <br>
+            <div class="social-links">
+                <span class="social-icon"><i class="ri-youtube-fill"></i></span>
+                <span class="social-icon"><i class="ri-facebook-fill"></i></span>
+                <span class="social-icon"><i class="ri-whatsapp-fill"></i></span>
+                <span class="social-icon"><i class="ri-instagram-fill"></i></span>
+                <span class="social-icon"><i class="ri-linkedin-fill"></i></span>
+            </div>
+        </div>
+        <div class="col-2">
+            <h1>Quick Links</h1>
+            <p>Home</p>
+            <p>About Us</p>
+            <p>Our Services</p>
+            <p>Contact Us</p>
+        </div>
+        <div class="col-2">
+            <h1>Practice</h1>
+            <p>DSA Problems</p>
+            <p>System Design</p>
+            <p>Mock Interviews</p>
+            <p>Roadmaps</p>
+        </div>
+        <div class="col-2">
+            <h1>Contact Us</h1>
+            <p>📧 hello@codenow.in</p>
+            <p>📍 Vijayawada, AP</p>
+            <p>📞 +91 98765 43210</p>
+            <p>Support Center</p>
+        </div>
+    </div>
+
+    <div class="footer-caption">
+        <p>Copyright &copy; CodeNow | RCE | CSE | 2026 — All rights reserved.</p>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const menuIcon = document.getElementById('menu-icon');
+        const navLinks = document.getElementById('nav-links');
+        menuIcon.addEventListener('click', () => {
+            navLinks.classList.toggle('open');
+        });
+    </script>
+
+</body>
+</html>
